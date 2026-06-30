@@ -1,5 +1,56 @@
 # Mobile App Skills
 
+> ## ⚠️ DEPRECATED — 2026-06-30
+>
+> This curated 12-skill wrapper is **no longer the recommended install path**.
+> The FunPay wizard now installs each skill from its upstream source directly,
+> catching the companion files we silently dropped when this repo first
+> shipped:
+>
+> | Upstream repo | Skill | Upstream files | Wrapper files |
+> |---|---|---:|---:|
+> | Meet-Miyani/compose-skill | compose-skill | **80** (40 refs, 1 script, 1 agent) | 1 |
+> | AvdLee/SwiftUI-Agent-Skill | swiftui-expert-skill | **40** (26 refs, 13 scripts) | 1 |
+> | callstackincubator/agent-skills | react-native-best-practices | **44** (41 refs, 1 agent) | 1 |
+> | safaiyeh/app-store-review-skill | app-store-review | **44** (5 rules, 1 agent, license) | 1 |
+> | minimax-ai/skills | flutter-dev | **13** (12 refs) | 1 |
+> | expo/skills | expo-deployment | **7** (5 refs, 1 agent) | 1 |
+> | android/skills | navigation-3 | **21** (20 refs) | 1 |
+> | android/skills | r8-analyzer | **9** (8 refs) | 1 |
+> | android/skills | jetpack-compose-adaptive | **12** (11 refs) | 1 |
+> | android/skills | migrate-xml-to-compose | **7** (6 refs) | 1 |
+> | AvdLee/SwiftUI-Agent-Skill | update-swiftui-apis | **2** (1 ref) | 1 |
+> | timequity/vibe-coder | push-notifications | 1 (root layout) | 1 |
+>
+> Install each skill from its upstream source directly:
+>
+> ```bash
+> npx -y skills add callstackincubator/agent-skills            --skill react-native-best-practices           --full-depth -g -a <agent> -y
+> npx -y skills add minimax-ai/skills                         --skill flutter-dev                            --full-depth -g -a <agent> -y
+> npx -y skills add Meet-Miyani/compose-skill                 --skill compose-skill                          --full-depth -g -a <agent> -y
+> npx -y skills add AvdLee/SwiftUI-Agent-Skill                --skill swiftui-expert-skill                  --full-depth -g -a <agent> -y
+> npx -y skills add AvdLee/SwiftUI-Agent-Skill                --skill update-swiftui-apis                   --full-depth -g -a <agent> -y
+> npx -y skills add expo/skills                               --skill expo-deployment                       --full-depth -g -a <agent> -y
+> npx -y skills add timequity/vibe-coder                      --skill push-notifications                    --full-depth -g -a <agent> -y
+> npx -y skills add safaiyeh/app-store-review-skill           --skill app-store-review                      --full-depth -g -a <agent> -y
+> npx -y skills add android/skills                            --skill adaptive                              --full-depth -g -a <agent> -y
+> npx -y skills add android/skills                            --skill migrate-xml-views-to-jetpack-compose  --full-depth -g -a <agent> -y
+> npx -y skills add android/skills                            --skill navigation-3                          --full-depth -g -a <agent> -y
+> npx -y skills add android/skills                            --skill r8-analyzer                           --full-depth -g -a <agent> -y
+> ```
+>
+> Repo is preserved for historical reference. Last HEAD (`a5ce0de`)
+> holds the original 12 SKILL.md (one per upstream name). We will NOT re-sync
+> downstream — the upstream repos are now the source of truth.
+>
+> ---
+>
+> ### Quick install (deprecated — see warning above)
+>
+> ```bash
+> npx -y skills add Neutralthiscrazy/mobile-app-skills -g -a <agent> -y
+> ```
+
 A curated collection of **12 agent skills** for cross-platform mobile development,
 shipped as a single installable bundle: `npx -y skills add Neutralthiscrazy/mobile-app-skills`.
 
